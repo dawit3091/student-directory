@@ -1,6 +1,7 @@
 import { useState } from "react";
 
 import StudentList from "./components/StudentList";
+import SearchBar from "./components/SearchBar";
 
 const initialStudents = [
   { studentId: "UGR/36694/17", name: "dawit Amare", email: "dawita471@gmail.com",
@@ -13,14 +14,21 @@ const initialStudents = [
 
 function App() {
   const [students, setStudents] = useState(initialStudents);
+  const [search, setSearch] = useState("");
+
+  const query = search.toLowerCase();
+  const filteredStudents = students.filter(
+    (student) =>
+      student.name.toLowerCase().includes(query) ||
+      student.course.toLowerCase().includes(query)
+  );
 
   return (
     <>
       <h1>Student Directory</h1>
-      
-      <StudentList students={students} />
+      <SearchBar search={search} onSearchChange={setSearch} />
+      <StudentList students={filteredStudents} />
     </>
   );
 }
-
 export default App;
