@@ -12,10 +12,13 @@ const initialStudents = [
 ];
 
 function App() {
+  const [students, setStudents] = useState(initialStudents);
+
   return (
     <>
       <h1>Student Directory</h1>
-      <StudentList students={initialStudents} />
+      
+      <StudentList students={students} />
     </>
   );
 }
