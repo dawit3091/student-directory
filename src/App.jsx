@@ -16,9 +16,9 @@ const initialStudents = [
     { studentId: "UGR/36687/17", name: "yosef branu", email: "john@gmail.com",
     course: "Computer Science", avatar: "https://i.pravatar.cc/100?img=13" },
     { studentId: "UGR/36694/17", name: "Robel bran", email: "robelbran@gmail.com",
-    course: "Software Engineering", avatar: "https://i.pravatar.cc/100?img=20" },
+    course: "Software Engineering", avatar: "https://i.pravatar.cc/100?img=14" },
     { studentId: "UGR/36694/17", name: "Abel Tesfaye", email: "abel@gmail.com",
-    course: "Software Engineering", avatar: "https://i.pravatar.cc/100?img=25" }
+    course: "Software Engineering", avatar: "https://i.pravatar.cc/100?img=12" }
 ];
 
 function App() {
