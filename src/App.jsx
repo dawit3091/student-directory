@@ -3,6 +3,9 @@ import { useState } from "react";
 import StudentList from "./components/StudentList";
 import SearchBar from "./components/SearchBar";
 
+import Header from "./components/Header";
+import "./App.css";
+
 const initialStudents = [
   { studentId: "UGR/36694/17", name: "dawit Amare", email: "dawita471@gmail.com",
     course: "Full-Stack Development", avatar: "https://i.pravatar.cc/100?img=1" },
@@ -25,7 +28,7 @@ function App() {
 
   return (
     <>
-      <h1>Student Directory</h1>
+     <Header count={filteredStudents.length} />
       <SearchBar search={search} onSearchChange={setSearch} />
       <StudentList students={filteredStudents} />
     </>
